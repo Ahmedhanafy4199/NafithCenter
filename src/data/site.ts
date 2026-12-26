@@ -42,8 +42,8 @@ export const siteConfig = {
   contact: {
     email: "abohanafy381@gmail.com",
     /** International WhatsApp format without + (Egypt +20 + 1122000000) */
-    whatsappNumber: "201013872394" as string | null,
-    /** Display phone number (stripped to tel:+201013872394 by formatPhoneHref) */
+    whatsappNumber: "201122646249" as string | null,
+    /** Display phone number (stripped to tel:+201122646249 by formatPhoneHref) */
     phoneNumber: "+20 11 2200 0000" as string | null,
     /** Confirmed street/district address from the official Google Maps link */
     streetAddress: "2437 شارع زهير بن قيس، حي الشعلة، الدمام 34263" as string | null,
